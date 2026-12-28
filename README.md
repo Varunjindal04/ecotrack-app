@@ -1,10 +1,13 @@
-# 🌱 EcoTrack: Smart Carbon Footprint Calculator & Analysis System
+# 🌳 Carbon Footprint Calculator Web App
+<a target="_blank" href="https://carbonfootprintcalculator.streamlit.app/">
+  <img src="media/Carbon Footprint Calculator Web Application.png">
+</a>
 
 ----
 
 ## 📌 About the Project
 
-EcoTrack is a web application that helps users estimate their daily carbon emissions based on their lifestyle habits.
+The Carbon Footprint Calculator is a web application that helps users estimate their monthly carbon emissions based on their daily lifestyle habits.
 
 With rising global carbon emissions, it is important for individuals to understand how their everyday activities—such as transportation, energy usage, and food consumption—impact the environment.
 
@@ -17,9 +20,9 @@ This project allows users to:
 
 ## 🚀 Features
 
-- 📊 Calculate daily carbon emissions  
+- 📊 Calculate monthly carbon emissions  
 - 🧠 Based on user lifestyle inputs  
-- 📈 Low, moderate or high impact rating  
+- 📈 Visual output of results  
 - 🌱 Promotes eco-friendly awareness  
 - 🖥️ Simple and user-friendly interface  
 
@@ -27,36 +30,28 @@ This project allows users to:
 
 ## 🛠️ Tech Stack
 
+### Backend:
 - Python  
+- Pandas  
+- NumPy  
+- Scikit-learn  
+
+### Frontend:
 - Streamlit  
+- HTML, CSS, JavaScript  
 
 ---
 
-## ▶️ How to Run
+## ▶️ How to Use
 
-```
-pip install -r requirements.txt
-streamlit run app.py
-```
+1. Open the app:  
+   👉 https://carbonfootprintcalculator.streamlit.app/
 
-Then enter your transport, distance, electricity use and diet, and select **Calculate Carbon Footprint**.
+2. Fill in your lifestyle details  
 
----
+3. Navigate through tabs and calculate your carbon footprint  
 
-## 📐 Emission Factors
-
-| Input | Factor | Source |
-|---|---|---|
-| Car | 0.166 kg CO₂e per km | UK Government conversion factors 2026 |
-| Bike (motorbike) | 0.114 kg CO₂e per km | UK Government conversion factors 2026 |
-| Public transport (local bus) | 0.102 kg CO₂e per km | UK Government conversion factors 2026 |
-| Walking | 0 | |
-| Electricity | 0.675 kg CO₂ per kWh | India grid average 2025-26, Central Electricity Authority, v22.0 |
-| Non-vegetarian diet | 5.63 kg CO₂e per day | [Scarborough et al. (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4372775/), medium meat-eaters |
-| Vegetarian diet | 3.81 kg CO₂e per day | Same study |
-| Vegan diet | 2.89 kg CO₂e per day | Same study |
-
-The results are rough estimates. The transport and diet figures are UK averages.
+4. View your results and understand your impact  
 
 ---
 
