@@ -1,7 +1,8 @@
 /* Background and page frame */
 .stApp { background-size: cover; background-position: right bottom; background-attachment: fixed; }
 [data-testid="stHeader"] { background: transparent; }
-[data-testid="stMainBlockContainer"] { max-width: 1240px; padding: 1.5rem 2rem 2rem; }
+/* The top padding keeps the menu clear of Streamlit's own header, which would block clicks on it. */
+[data-testid="stMainBlockContainer"] { max-width: 1240px; padding: 4.25rem 2rem 2rem; }
 
 /* Menu */
 .st-key-menu { background: #17302B; border-radius: 10px; padding: .4rem .5rem; gap: .25rem; width: fit-content; max-width: 100%; }
@@ -40,7 +41,7 @@
 .credit { display: inline-block; background: #17302B; color: #DCE9E4; border-radius: 6px; padding: .2rem .6rem; font-size: .85rem; }
 
 @media (max-width: 640px) {
-  [data-testid="stMainBlockContainer"] { padding: 1rem .8rem 7rem; }
+  [data-testid="stMainBlockContainer"] { padding: 4.25rem .8rem 7rem; }
   .st-key-menu a { padding: .35rem .5rem; }
   .st-key-menu a p { font-size: .85rem; }
   .st-key-panel, .st-key-result { padding: 1.4rem 1.2rem 1.6rem; margin-top: .5rem; }
