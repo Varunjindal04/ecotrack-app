@@ -55,14 +55,6 @@ This project allows users to:
 
 ---
 
-## 📸 Screenshots
-
-![image](https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/d052317d-30d0-41bd-bf11-df4768e7e682)
-
-![image](https://github.com/mesutdmn/Carbon-Footprint-Calculator-App/assets/72805471/c8368830-0c99-495e-b7a4-2c35b1910fa3)
-
----
-
 ## 👨‍💻 Author
 
 **Varun Jindal**
