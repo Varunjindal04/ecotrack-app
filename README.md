@@ -32,18 +32,14 @@ This project allows users to:
 
 ---
 
-## ▶️ How to Use
-
-Open the live app: https://ecotrack-varunjindal.streamlit.app/
-
-Enter your transport, distance, electricity use and diet, then select **Calculate Carbon Footprint**.
-
-To run it on your own computer:
+## ▶️ How to Run
 
 ```
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+Then enter your transport, distance, electricity use and diet, and select **Calculate Carbon Footprint**.
 
 ---
 
