@@ -1,5 +1,5 @@
 import streamlit as st
-from functions import *
+from emissions import calculate_carbon_footprint
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
@@ -21,7 +21,8 @@ st.header("📊 Enter Your Details")
 
 transport = st.selectbox(
     "🚗 Transportation Type",
-    ["Car", "Bike", "Public Transport", "Walking"]
+    ["Car", "Bike", "Public Transport", "Walking"],
+    help="Bike means a motorbike or scooter. If you cycle, choose Walking."
 )
 
 distance = st.number_input(
@@ -50,7 +51,7 @@ if st.button("Calculate Carbon Footprint"):
         diet
     )
 
-    st.success(f"🌍 Your estimated carbon footprint is: {result} kg CO₂/day")
+    st.success(f"🌍 Your estimated carbon footprint is: {result:.2f} kg CO₂/day")
 
     # ---------------- INTERPRETATION ----------------
     st.subheader("📈 Analysis")
@@ -61,6 +62,18 @@ if st.button("Calculate Carbon Footprint"):
         st.warning("⚠ Moderate impact. Consider reducing energy usage.")
     else:
         st.error("❌ High impact. Try eco-friendly alternatives.")
+
+with st.expander("How is this calculated?"):
+    st.markdown("""
+Your footprint is distance × a transport factor, plus electricity × a grid
+factor, plus a daily figure for your diet.
+
+- **Transport:** UK Government conversion factors 2026
+- **Electricity:** India grid average for 2025-26, Central Electricity Authority
+- **Diet:** Scarborough et al. (2014), a UK study
+
+These are averages, so treat the result as a rough estimate.
+""")
 
 # ---------------- FOOTER ----------------
 st.markdown("---")
