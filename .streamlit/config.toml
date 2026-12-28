@@ -1,4 +1,21 @@
 [server]
 headless = true
-port = 10000
-enableCORS = false
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1F5A4C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4F1"
+textColor = "#17302B"
+borderColor = "#BCCDC6"
+font = "Overpass"
+baseRadius = "8px"
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/Overpass.ttf"
+weight = "100 900"

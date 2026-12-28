@@ -1,0 +1,49 @@
+/* Background and page frame */
+.stApp { background-size: cover; background-position: right bottom; background-attachment: fixed; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainBlockContainer"] { max-width: 1240px; padding: 1.5rem 2rem 2rem; }
+
+/* Menu */
+.st-key-menu { background: #17302B; border-radius: 10px; padding: .4rem .5rem; gap: .25rem; width: fit-content; max-width: 100%; }
+.st-key-menu a { padding: .45rem .9rem; border-radius: 7px; }
+.st-key-menu a p { color: #DCE9E4; font-weight: 600; }
+.st-key-menu a:hover { background: #2A4D45; }
+.st-key-menu .st-key-menu_current a { background: #F0C137; }
+.st-key-menu .st-key-menu_current a p { color: #17302B; }
+
+/* Panels */
+.st-key-panel, .st-key-result { background: #FFFFFF; border-radius: 14px; padding: 2rem 2.2rem 2.2rem; margin-top: 1.5rem; }
+.st-key-panel { max-width: 500px; }
+.st-key-result { max-width: 860px; }
+.stApp h1 { font-weight: 800; font-size: 2.4rem; line-height: 1.1; letter-spacing: -.02em; padding: 0 0 .4rem; text-wrap: balance; }
+.stApp h3 { font-weight: 800; font-size: 1.25rem; padding-bottom: 0; }
+
+/* Choices */
+.stApp [data-testid="stCaptionContainer"] p { color: #4F645E; opacity: 1; }
+.stApp [data-testid="stCaptionContainer"] { opacity: 1; }
+.stApp [role="radiogroup"] { gap: .5rem; width: 100%; }
+.stApp [data-testid="stRadio"], .stApp [data-testid="stRadio"] > div { width: 100%; }
+
+/* Result */
+.bars, .swaps { font-size: 1rem; }
+.bar { display: grid; grid-template-columns: 5.6rem 1fr 4rem; align-items: center; gap: .7rem; padding: .35rem 0; }
+.bar i { display: block; height: 14px; }
+.bar b { display: block; height: 100%; min-width: 2px; background: #1F5A4C; border-radius: 0 4px 4px 0; }
+.bar span:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.swaps div { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-top: 1px solid #D5E0DB; }
+.swaps b { white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* An Indian roadside milestone, with the result painted on it */
+.milestone { width: 230px; margin: 0 auto; background: #F7F7F2; border: 3px solid #17302B; border-radius: 115px 115px 0 0; overflow: hidden; text-align: center; color: #17302B; padding-bottom: 1.4rem; }
+.milestone div { height: 112px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: .7rem; border-bottom: 3px solid #17302B; font-weight: 800; font-size: 1.2rem; }
+.milestone strong { display: block; font-size: 4rem; font-weight: 900; line-height: 1; padding: 1.4rem 0 .3rem; }
+.milestone span { font-weight: 600; line-height: 1.3; }
+.credit { display: inline-block; background: #17302B; color: #DCE9E4; border-radius: 6px; padding: .2rem .6rem; font-size: .85rem; }
+
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] { padding: 1rem .8rem 7rem; }
+  .st-key-menu a { padding: .35rem .5rem; }
+  .st-key-menu a p { font-size: .85rem; }
+  .st-key-panel, .st-key-result { padding: 1.4rem 1.2rem 1.6rem; margin-top: .5rem; }
+  .stApp h1 { font-size: 1.9rem; }
+  .st-key-result [data-testid="stHorizontalBlock"] { gap: 1rem; }
+}
